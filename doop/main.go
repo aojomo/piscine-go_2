@@ -1,5 +1,4 @@
-package doop
-package main
+package piscine
 
 import "os"
 
