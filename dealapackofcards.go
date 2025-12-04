@@ -12,7 +12,7 @@ func DealAPackOfCards(deck []int) {
 
 		start := (p - 1) * 3
 
-		for i := 0; i < 3; i+ {
+		for i := 0; i < 3; i++ {
 			fmt.Printf("%d", deck[start+i])
 			if i < 2 {
 				fmt.Printf(", ")
