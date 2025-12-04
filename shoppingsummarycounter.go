@@ -8,7 +8,7 @@ func ShoppingSummaryCounter(str string) map[string]int {
 	for _, word := range wordList {
 		_, ok := counts[word]
 		if ok {
-			counts[word] += 1
+			counts[word] = 1
 		} else {
 			counts[word] = 1
 		}
