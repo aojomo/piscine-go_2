@@ -1,16 +1,21 @@
 package piscine
 
-func Rot14(s string) string {
-	var result string
-	for _, c := range s {
-
-		if c >= 'A' && c <= 'Z' {
-			result += string('A' + (c-'A'+14)%26)
-		} else if c >= 'a' && c <= 'z' {
-			result += string('a' + (c-'a'+14)%26)
-		} else {
-			result += string(c)
+func Rot14(s string) (result string) {
+	for _, r := range s {
+		if r >= 'a' && r <= 'z' {
+			if r >= 'm' {
+				r -= 12
+			} else {
+				r += 14
+			}
+		} else if r >= 'A' && r <= 'Z' {
+			if r >= 'M' {
+				r -= 12
+			} else {
+				r += 14
+			}
 		}
+		result += string(r)
 	}
 	return result
 }
