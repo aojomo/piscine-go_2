@@ -37,11 +37,10 @@ func LoafOfBread(str string) string {
 			count = 0
 			skipNext = true
 		}
-	}
 
 	if result == "" {
 		return "Invalid Output\n"
 	}
 
 	return result + "\n"
-}
+	
