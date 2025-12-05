@@ -1,15 +1,14 @@
-package fixthemain
-package piscine
+package main
 
 import "github.com/01-edu/z01"
 
 const (
-	CLOSE = iota
-	OPEN
+	OPEN  = "OPEN"
+	CLOSE = "CLOSE"
 )
 
 type Door struct {
-	state int
+	state string
 }
 
 func PrintStr(s string) {
@@ -18,25 +17,24 @@ func PrintStr(s string) {
 	}
 }
 
-func OpenDoor(ptrDoor *Door) bool {
-	PrintStr("Door Opening...")
+func OpenDoor(ptrDoor *Door) {
+	PrintStr("Door Opening...\n")
 	ptrDoor.state = OPEN
-	return true
 }
 
 func CloseDoor(ptrDoor *Door) bool {
-	PrintStr("Door Closing...")
+	PrintStr("Door Closing...\n")
 	ptrDoor.state = CLOSE
 	return true
 }
 
 func IsDoorOpen(ptrDoor *Door) bool {
-	PrintStr("is the Door opened ?")
+	PrintStr("is the Door opened ?\n")
 	return ptrDoor.state == OPEN
 }
 
 func IsDoorClose(ptrDoor *Door) bool {
-	PrintStr("is the Door closed ?")
+	PrintStr("is the Door closed ?\n")
 	return ptrDoor.state == CLOSE
 }
 
