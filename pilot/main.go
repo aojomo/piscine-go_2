@@ -1,4 +1,3 @@
-package pilot
 package main
 
 import "fmt"
@@ -10,14 +9,14 @@ type Pilot struct {
 	Aircraft int
 }
 
-const Aircraft1 = 1
-
 func main() {
-	donnie := Pilot{
-		Name:     "Donnie",
-		Life:     100.0,
-		Age:      24,
-		Aircraft: Aircraft1,
-	}
+	var donnie Pilot
+	donnie.Name = "Donnie"
+	donnie.Life = 100.0
+	donnie.Age = 24
+	donnie.Aircraft = Aircraft1
+
 	fmt.Println(donnie)
 }
+
+const Aircraft1 = 1
