@@ -1,4 +1,4 @@
-package main
+package piscine
 
 func ListLast(l *List) interface{} {
 	if l.Head == nil {
