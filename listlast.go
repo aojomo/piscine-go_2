@@ -1,11 +1,11 @@
-package piscine
+package main
 
 func ListLast(l *List) interface{} {
 	if l.Head == nil {
 		return nil
 	}
 
-	current := .Head
+	current := l.Head
 	for current.Next != nil {
 		current = current.Next
 	}
